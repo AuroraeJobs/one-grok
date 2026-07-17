@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon District — Walkable 3D City</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="c"></canvas>
+      <div id="hud">
+        <div id="crosshair"></div>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <p class="kicker">NEON DISTRICT</p>
+            <h1>Walk the city</h1>
+            <p class="hint">
+              Click to enter · <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move ·
+              <kbd>Shift</kbd> run · <kbd>Space</kbd> jump · Mouse look ·
+              <kbd>Esc</kbd> release
+            </p>
+            <button id="start-btn" type="button">Enter city</button>
+          </div>
+        </div>
+        <div id="stats" class="stats hidden">
+          <span id="pos">—</span>
+          <span id="fps">—</span>
+        </div>
+        <div id="minimap-wrap" class="hidden">
+          <canvas id="minimap" width="140" height="140"></canvas>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
